@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "927906437231",
+    "project_id": "viveiro-caatinga",
+    "storage_bucket": "viveiro-caatinga.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927906437231:android:b70e7eec0057b203dfd59a",
+        "android_client_info": {
+          "package_name": "com.example.meu_viveiro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZMlR53L-LDTTMTROKr-mXfbTHZEnh5oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
